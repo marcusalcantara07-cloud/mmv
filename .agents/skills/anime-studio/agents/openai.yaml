@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anime Studio"
+  short_description: "Anima imagens em clipes locais de anime"
+  default_prompt: "Anime estas imagens em um clipe usando Anime Studio."
