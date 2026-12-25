@@ -20,6 +20,14 @@ Quando o plugin Higgsfield estiver disponível, use o fluxo Anime Studio do plug
 
 Não crie projeto de série, elenco, cenas extras, trilha sonora ou voz sem necessidade para o pedido.
 
+## Direção dos planos e continuidade
+
+Antes de gerar, monte um plano curto por imagem ou painel: ordem, duração alvo, enquadramento, uma ação principal e o que deve permanecer estável. Descreva a ação como pose inicial, movimento e acomodação. Use somente o movimento necessário para a cena.
+
+Se uma página tiver vários painéis, trate cada painel como plano separado e monte os clipes na ordem de leitura. Não interpole nem gere movimento atravessando a borda entre painéis. Para personagens recorrentes, reutilize as referências fornecidas e preserve os traços, roupa e cores que aparecem nelas; não invente detalhes ausentes.
+
+Ao revisar, compare o começo, o fim e alguns quadros durante a ação com a imagem enviada. Procure deriva no rosto e na roupa, mãos deformadas, linhas tremendo, fundo mudando e texto ou balões alterados. Se usar interpolação local, processe cada plano separadamente e suavize só movimentos que se beneficiem disso; preserve rostos, mãos e poses de impacto. Confira uma sequência de quadros antes e depois da interpolação.
+
 ## Fluxo local
 
 Se o usuário pedir especificamente uma alternativa local, use `scripts/studio.py`. Para uma prévia imediata, o comando `render` com `--mode camera` cria movimento de câmera usando FFmpeg. Isso movimenta o enquadramento e não anima personagens. Exemplo de sintaxe
